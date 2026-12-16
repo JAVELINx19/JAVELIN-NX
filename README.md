@@ -34,7 +34,7 @@ Discord: [Horizon OC](https://discord.gg/rCPYbypzg) (Channel #overclocking)
 
 1. From `Hekate` → `Launch` choose `EMUMMC - (CFW)`
 2. Opening the `Ultrahand` menu by the default button combination `ZR + ZL + Down`(This can be changed at anytime).
-3. Use the `Horizon OC` overlay to manage overclocking settings. Refer to the [Guides](#guides)
+3. Use the `Horizon OC` overlay to manage overclocking settings. First you should refer to the [Guides](#guides) and before using any overclocks, you must not without enabling UnderVolt modes first!
 4. The lower the acceleration parameters, the safer and the fewer side effects. `Use wisely and refer to the Guides first!`
 5. Recommended overclocking parameters for handheld mode and battery life on `Mariko`: CPU `1020 - 1428`, GPU `768 - 921`, Mem 2100Mhz-2400Mhz.
 6. Handheld power draw will determine your clocks, this will depend on your battery life goals, but keep power draw under 8.5W-11W max.
