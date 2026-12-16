@@ -28,13 +28,13 @@ Discord: [Horizon OC](https://discord.gg/rCPYbypzg) (Channel #overclocking)
 ## Installation
 
 1. Make a backup and remove everything except the `Nintendo` and `emuMMC` folders on the SD card.
-2. Unpack [JAVELIN-NX](https://github.com/JAVELINx19/JAVELIN-NX/raw/main/JAVELIN-NX.zip) to the root of the SD card. Use a card reader, or `Hekate` → `Tools` → `USB Tools` and then Reboot. 
+2. Unpack [JAVELIN-NX](https://github.com/JAVELINx19/JAVELIN-NX/raw/main/JAVELIN-NX.zip) to the root of the SD card. Use a card reader, or `Hekate` → `Tools` → `USB Tools` → `SD Card`. 
 
 ## Usage
 
-1. From `Hekate` → `Launch` choose `EMUMMC (CFW)`
+1. From `Hekate` → `Launch` choose `EMUMMC - (CFW)`
 2. Opening the `Ultrahand` menu by the default button combination `ZR + ZL + Down`(This can be changed at anytime).
-3. Use the `Horizon OC` overlay to manage overclocking settings.
+3. Use the `Horizon OC` overlay to manage overclocking settings. Refer to the [Guides](#guides)
 4. The lower the acceleration parameters, the safer and the fewer side effects. `Use wisely and refer to the Guides first!`
 5. Recommended overclocking parameters for handheld mode and battery life on `Mariko`: CPU `1020 - 1428`, GPU `768 - 921`, Mem 2100Mhz-2400Mhz.
 6. Handheld power draw will determine your clocks, this will depend on your battery life goals, but keep power draw under 8.5W-11W max.
