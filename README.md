@@ -38,7 +38,8 @@ Discord: [Horizon OC](https://discord.gg/rCPYbypzg) (Channel #overclocking)
 4. The lower the acceleration parameters, the safer and the fewer side effects. `Use wisely and refer to the Guides first!`
 5. Recommended overclocking parameters for handheld mode and battery life on `Mariko`: CPU `1020 - 1428`, GPU `768 - 921`, Mem 2100Mhz-2400Mhz.
 6. Handheld power draw will determine your clocks, this will depend on your battery life goals, but keep power draw under 8.5W-11W max.
-7. Using an official Switch Charger/PD-Charger, you can use your desired clocks after you've completed overclock and undervolting setup for your switch.  8. This will take a considerable amount of stability testing so make sure learn your console's most stable settings first.
+7. Using an official Switch Charger/PD-Charger, you can use your desired clocks after you've completed overclock and undervolting setup for your switch.
+8. This will take a considerable amount of stability testing so make sure learn your console's most stable settings first.
 
 ## HomeBrew Menu
 
