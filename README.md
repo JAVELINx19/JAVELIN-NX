@@ -17,7 +17,7 @@ Discord: [Horizon OC](https://discord.gg/rCPYbypzg) (Channel #overclocking)
 ## Table of Contents
 - [Installation](#installation)
 - [Usage](#usage)
-- [HomeBrew Menu](homebrew-menu)
+- [HomeBrew Menu](#homebrew-menu)
 - [Supported Hardware](#supported-hardware)
 - [Guides](#guides)
 - [FAQ](#faq)
