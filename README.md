@@ -84,4 +84,26 @@ Sphaira can also be used to replace the standard HomeBrew Menu. With Sphaira ope
 
 ## Credits
 
-Special thanks to meha, ppkantorski (b0rd2dEAth), Cooler3D, redraz, b3711, lineon, MasaGratoR, CtC, Efosamark, i3sey, Irene, khmm12, ChanseyIsTheBest, 
+| Contributor | Role |
+|---|---|
+| **Lightos's Cat** | Cat |
+| **Souldbminer** | hoc-clk and loader development |
+| **Lightos** | Loader patches, hoc-clk development, guides |
+| **TDRR** | HOC logo design |
+| **tetetete-ctrl** | Website design |
+| **SciresM** | Atmosphere CFW |
+| **CTCaer** | L4T, Hekate, proper RAM timings |
+| **KazushiMe** | Switch OC Suite |
+| **Hanai3bi (Meha)** | Switch OC Suite, EOS, sys-clk-eos |
+| **NaGaa95** | L4T-OC kernel, Status Monitor fork |
+| **B3711 (halop)** | EOS, contributions |
+| **sys-clk team** (m4xw, p-sam, natinusala) | sys-clk |
+| **Dominatorul** | Soctherm driver, guides, general help |
+| **ppkantorski** | Ultrahand sys-clk & Status Monitor fork |
+| **MasaGratoR** | Status Monitor & Display Refresh Rate driver |
+| **MasaGratoR, ZachyCatGames** | General help |
+| **Dominatorul, Samybigio, Arcdelta, Miki, Happy, Winnerboi77, Blaise, Alvise, agjeocach, frost, letum00, Xenshen** | Testing |
+| **Samybigio2011, Miki** | Italian translations |
+| **angelblaster** | Korean translations |
+| **q1332348216-glitch** | Chinese translations |
+| **Nvidia** | [Tegra X1 TRM](https://developer.nvidia.com/embedded/dlc/tegra-x1-technical-reference-manual), soctherm driver, L4T |
