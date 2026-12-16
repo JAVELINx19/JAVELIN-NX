@@ -78,7 +78,7 @@ Sphaira can also be used to replace the standard HomeBrew Menu. With Sphaira ope
 - [Ultrahand-Overlay](https://github.com/ppkantorski/Ultrahand-Overlay)
 - [Status Monitor](https://github.com/masagrator/Status-Monitor-Overlay)
 - [sys-FTP](https://github.com/ppkantorski/ftpsrv)
-- [DBI](https://github.com/rashevskyv/dbi)
+- [DBI](https://github.com/rashevskyv/DBIPatcher)
 - [Lockpick RCM](https://github.com/s1204IT/Lockpick_RCM)
 - [TegraExplorer](https://github.com/suchmememanyskill/TegraExplorer)
 
