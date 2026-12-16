@@ -34,7 +34,7 @@ Discord: [Horizon OC](https://discord.gg/rCPYbypzg) (Channel #overclocking)
 
 1. From `Hekate` → `Launch` choose `EMUMMC - (CFW)`
 2. Opening the `Ultrahand` menu by the default button combination `ZR + ZL + Down`(This can be changed at anytime).
-3. Use the `Horizon OC` overlay to manage overclocking settings. First you should refer to the [Guides](#guides) and before using any overclocks, you must not without enabling UnderVolt modes first!
+3. Use the `Horizon OC` overlay to manage overclocking settings. First you should refer to the [Guides](#guides) and before using any overclocks, you must not without enabling Undervolt modes first!
 4. The lower the acceleration parameters, the safer and the fewer side effects. `Use wisely and refer to the Guides first!`
 5. Recommended overclocking parameters for handheld mode and battery life on `Mariko`: CPU `1020 - 1428`, GPU `768 - 921`, Mem 2100Mhz-2400Mhz.
 6. Handheld power draw will determine your clocks, this will depend on your battery life goals, but keep power draw under 8.5W-11W max.
@@ -43,7 +43,8 @@ Discord: [Horizon OC](https://discord.gg/rCPYbypzg) (Channel #overclocking)
 
 ## HomeBrew Menu
 
-To launch HomeBrew apps open the Album or any game icon whilst holding the `R` button. You can also install a forwarder application via `Sphaira` or `DBI`: I suggest using Sphaira and navigating to the hbloader.nro or sphaira.nro and pressing `X` and choosing `Install Forwarder` (Make Home screen forwarders ONLY in EmuMMC). 
+To launch HomeBrew apps open the Album or any game icon whilst holding the `R` button. You can also install a forwarder application via `Sphaira` or `DBI`
+I suggest using Sphaira and navigating to the hbloader.nro or sphaira.nro and pressing `X` and choosing `Install Forwarder` (Make Home screen forwarders ONLY in EmuMMC). 
 
 Sphaira can also be used to replace the standard HomeBrew Menu. With Sphaira open, Press `Y(Menu)` → `Advanced Options` → `Replace hbmenu on exit`
 
@@ -66,7 +67,7 @@ Sphaira can also be used to replace the standard HomeBrew Menu. With Sphaira ope
 - For questions, help, wishes and suggestions, feel free to contact the Discord Server Partners [NSwitch 60FPS Cheats & Mods](https://discord.com/invite/UqN6FcepTQ) (channel #overlocking) and [Horizon OC](https://discord.gg/rCPYbypzg) (Channel #overclocking)
 
 ## Included Content
-Custom packages.ini for Ultrahand to include as easy toggle for the FTP Server and for toggling USB3 Mode
+Custom packages.ini for Ultrahand to include an easy toggle for the FTP Server and for toggling USB3 Mode
 
 ![Example](example1.jpg) ![Example2](example2.jpg)
 
@@ -82,6 +83,7 @@ Custom packages.ini for Ultrahand to include as easy toggle for the FTP Server a
 - [Status Monitor](https://github.com/masagrator/Status-Monitor-Overlay)
 - [sys-FTP](https://github.com/ppkantorski/ftpsrv)
 - [DBI](https://github.com/rashevskyv/DBIPatcher)
+- [SwitchBlade](https://github.com/exploitz86/SwitchBlade)
 - [Lockpick RCM](https://github.com/s1204IT/Lockpick_RCM)
 - [TegraExplorer](https://github.com/suchmememanyskill/TegraExplorer)
 
