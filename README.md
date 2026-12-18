@@ -1,7 +1,7 @@
 # JAVELIN-NX
 Semi-Lightweight Custom Firmware Pack bundled with HorizonOC for Nintendo Switches. It has the essentials and some of the more useful apps that I would recommend to anyone.
 
-![Banner](banner.jpg)
+![Banner](banner.png)
 
 > [!NOTE]  
 > The project is being developed for informational purposes showing the capabilities of the Switch hardware and is not aimed at extracting commercial benefits.
